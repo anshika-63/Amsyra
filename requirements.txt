@@ -1,0 +1,5 @@
+streamlit
+adaption
+python-dotenv
+pydantic
+pytest
